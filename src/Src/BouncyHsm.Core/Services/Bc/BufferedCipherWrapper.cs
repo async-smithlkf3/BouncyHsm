@@ -7,7 +7,7 @@ using System.Threading.Tasks;
 
 namespace BouncyHsm.Core.Services.Bc;
 
-internal class BufferedChiperWrapper : IWrapper
+internal class BufferedCipherWrapper : IWrapper
 {
     private readonly IBufferedCipher bufferedCipher;
     private ICipherParameters? parameters;
@@ -18,10 +18,10 @@ internal class BufferedChiperWrapper : IWrapper
         get => this.bufferedCipher.AlgorithmName;
     }
 
-    public BufferedChiperWrapper(IBufferedCipher bufferedCipher, bool forWrappig = false)
+    public BufferedCipherWrapper(IBufferedCipher bufferedCipher, bool forWrapping = false)
     {
         this.bufferedCipher = bufferedCipher;
-        this.forWrapping = forWrappig;
+        this.forWrapping = forWrapping;
         this.parameters = null;
     }
 
@@ -59,6 +59,6 @@ internal class BufferedChiperWrapper : IWrapper
 
     public override string ToString()
     {
-        return $"Buffered chiper wrapper with {this.AlgorithmName}";
+        return $"Buffered cipher wrapper with {this.AlgorithmName}";
     }
 }

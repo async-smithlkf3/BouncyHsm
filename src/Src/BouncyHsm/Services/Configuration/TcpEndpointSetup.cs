@@ -1,7 +1,7 @@
 ﻿
 namespace BouncyHsm.Services.Configuration;
 
-public class TcpEnspointSetup
+public class TcpEndpointSetup
 {
     public string Endpoint
     {
@@ -21,7 +21,7 @@ public class TcpEnspointSetup
         set;
     }
 
-    public TcpEnspointSetup()
+    public TcpEndpointSetup()
     {
         this.Endpoint = string.Empty;
     }

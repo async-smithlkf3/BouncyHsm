@@ -6,7 +6,7 @@ using Microsoft.Extensions.Logging.Abstractions;
 namespace BouncyHsm.Core.Tests.Services.Contracts.Generators;
 
 [TestClass]
-public class GenericSeecretKeyGeneratorTests
+public class GenericSecretKeyGeneratorTests
 {
     [DataTestMethod]
     [DataRow(CKK.CKK_GENERIC_SECRET, 12)]
@@ -22,7 +22,7 @@ public class GenericSeecretKeyGeneratorTests
     [DataRow(CKK.CKK_SHA_1_HMAC, 20)]
     public void Generate_CallWithLen_Success(CKK keyType, int size)
     {
-        GenericSeecretKeyGenerator generator = new GenericSeecretKeyGenerator(new NullLogger<GenericSeecretKeyGenerator>());
+        GenericSecretKeyGenerator generator = new GenericSecretKeyGenerator(new NullLogger<GenericSecretKeyGenerator>());
         Dictionary<CKA, IAttributeValue> template = new Dictionary<CKA, IAttributeValue>()
         {
             {CKA.CKA_KEY_TYPE, AttributeValue.Create((uint)keyType) },

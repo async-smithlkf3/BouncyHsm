@@ -5,12 +5,12 @@ using Org.BouncyCastle.Security;
 
 namespace BouncyHsm.Core.Services.Contracts.Generators;
 
-internal class GenericSeecretKeyGenerator : IKeyGenerator
+internal class GenericSecretKeyGenerator : IKeyGenerator
 {
-    private readonly ILogger<GenericSeecretKeyGenerator> logger;
+    private readonly ILogger<GenericSecretKeyGenerator> logger;
     private IReadOnlyDictionary<CKA, IAttributeValue>? template;
 
-    public GenericSeecretKeyGenerator(ILogger<GenericSeecretKeyGenerator> logger)
+    public GenericSecretKeyGenerator(ILogger<GenericSecretKeyGenerator> logger)
     {
         this.logger = logger;
     }
@@ -55,7 +55,7 @@ internal class GenericSeecretKeyGenerator : IKeyGenerator
 
     public override string ToString()
     {
-        return "GenericSeecretKeyGenerator";
+        return "GenericSecretKeyGenerator";
     }
 
     private void CheckTemplate(IReadOnlyDictionary<CKA, IAttributeValue> template)
