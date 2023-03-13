@@ -20,6 +20,13 @@
 #define NEW_LINE_STR "\n"
 #define GetCurrentPid() ((uint64_t)getpid())
 
+
+#ifdef __GNUC__
+int strcpy_s(char* destination, size_t SizeInBytes, const char* _Source);
+int strncpy_s(char* destination, size_t destsz, const char* _Source, size_t count);
+int memcpy_s(void* restrictDest, size_t destsz, const void* restrictSrc, size_t count);
+#endif
+
 #endif
 
 
