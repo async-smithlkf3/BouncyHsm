@@ -9,12 +9,12 @@
 #
 #     - To trigger manual generation invoke:
 #
-#         nuke --generate-configuration GitHubActions_BuildBouncyHsm --host GitHubActions
+#         nuke --generate-configuration GitHubActions_Nuke_Build --host GitHubActions
 #
 # </auto-generated>
 # ------------------------------------------------------------------------------
 
-name: BuildBouncyHsm
+name: Nuke_Build
 
 on: [workflow_dispatch]
 
