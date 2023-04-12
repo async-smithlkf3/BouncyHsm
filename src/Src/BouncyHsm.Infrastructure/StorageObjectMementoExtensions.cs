@@ -6,7 +6,7 @@ using System.Linq;
 using System.Text;
 using System.Threading.Tasks;
 
-namespace BouncyHsm.Infrastructure.Storage.InMemory;
+namespace BouncyHsm.Infrastructure;
 
 internal static class StorageObjectMementoExtensions
 {
