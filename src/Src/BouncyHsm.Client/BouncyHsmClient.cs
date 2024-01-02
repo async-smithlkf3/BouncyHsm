@@ -1,6 +1,6 @@
-namespace BouncyHsm.Spa.Services.Client;
+namespace BouncyHsm.Client;
 
-internal partial class BouncyHsmClient
+public partial class BouncyHsmClient
 {
     public BouncyHsmClient(string baseAddress, HttpClient httpClient)
         : this(httpClient)

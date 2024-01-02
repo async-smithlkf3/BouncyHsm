@@ -16,7 +16,7 @@
 #pragma warning disable 3016 // Disable "CS3016 Arrays as attribute arguments is not CLS-compliant"
 #pragma warning disable 8603 // Disable "CS8603 Possible null reference return"
 
-namespace BouncyHsm.Spa.Services.Client
+namespace BouncyHsm.Client
 {
     using System = global::System;
 
@@ -194,7 +194,7 @@ namespace BouncyHsm.Spa.Services.Client
     }
 
     [System.CodeDom.Compiler.GeneratedCode("NSwag", "13.18.5.0 (NJsonSchema v10.8.0.0 (Newtonsoft.Json v13.0.0.0))")]
-    internal partial class BouncyHsmClient : IBouncyHsmClient
+    public partial class BouncyHsmClient : IBouncyHsmClient
     {
         private string _baseUrl = "https://localhost:7007";
         private System.Net.Http.HttpClient _httpClient;
