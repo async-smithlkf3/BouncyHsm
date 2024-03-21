@@ -6,7 +6,7 @@ using System.Threading.Tasks;
 
 namespace BouncyHsm.Core.UseCases.Contracts;
 
-public enum P12ImportMode
+public enum PrivateKeyImportMode
 {
     Local,
     LocalInQualifiedArea,
