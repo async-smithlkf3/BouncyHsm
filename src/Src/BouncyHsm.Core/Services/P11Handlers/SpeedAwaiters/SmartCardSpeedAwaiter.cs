@@ -3,9 +3,9 @@ using Microsoft.Extensions.Logging;
 
 namespace BouncyHsm.Core.Services.P11Handlers.SpeedAwaiters;
 
-internal class SmardCardSpeedAwaiter : BaseSpeedAwaiter
+internal class SmartCardSpeedAwaiter : BaseSpeedAwaiter
 {
-    public SmardCardSpeedAwaiter(ITimeAccessor timeAccessor, ILogger<SmardCardSpeedAwaiter> logger)
+    public SmartCardSpeedAwaiter(ITimeAccessor timeAccessor, ILogger<SmartCardSpeedAwaiter> logger)
         : base(timeAccessor, logger)
     {
     }
