@@ -33,6 +33,11 @@ public static class Program
         string pkcs11Location = Path.Combine(contentDir, BouncyHsmPkcs11Paths.CurrentPlatformSpecificPkcs11Path);
 
         Console.WriteLine("Load lib from: {0}", pkcs11Location);
+        foreach(var ip in System.Net.Dns.GetHostAddresses("bouncy_hsm_server"))
+        {
+            Console.WriteLine(" > bouncy_hsm_server : {0}", ip );
+        }
+        
         Pkcs11InteropFactories factories = new Pkcs11InteropFactories();
         using IPkcs11Library library = factories.Pkcs11LibraryFactory.LoadPkcs11Library(factories,
         pkcs11Location,
