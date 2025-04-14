@@ -7,7 +7,7 @@ using System.Threading.Tasks;
 
 namespace BouncyHsm.Pkcs11IntegrationTests;
 
-internal static class CKM_V3_1
+internal static class CKM_V3_0
 {
     public const CKM CKM_SHA_1_KEY_GEN = (CKM)0x00004003;
     public const CKM CKM_SHA224_KEY_GEN = (CKM)0x00004004;
