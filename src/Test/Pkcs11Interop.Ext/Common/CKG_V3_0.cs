@@ -5,9 +5,9 @@ using System.Linq;
 using System.Text;
 using System.Threading.Tasks;
 
-namespace BouncyHsm.Pkcs11IntegrationTests;
+namespace Pkcs11Interop.Ext.Common;
 
-internal static class CKG_V3_0
+public static class CKG_V3_0
 {
     public const CKG CKG_MGF1_SHA3_224 = (CKG)0x00000006;
     public const CKG CKG_MGF1_SHA3_256 = (CKG)0x00000007;
