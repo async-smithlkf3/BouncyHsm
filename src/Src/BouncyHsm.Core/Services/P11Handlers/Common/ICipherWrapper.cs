@@ -3,13 +3,13 @@ using Org.BouncyCastle.Crypto;
 
 namespace BouncyHsm.Core.Services.P11Handlers.Common;
 
-internal interface IBufferedCipherWrapper
+internal interface ICipherWrapper
 {
-    IBufferedCipher IntoEncryption(KeyObject keyObject);
+    CipherUinion IntoEncryption(KeyObject keyObject);
 
     IWrapper IntoWrapping(KeyObject keyObject);
 
-    IBufferedCipher IntoDecryption(KeyObject keyObject);
+    CipherUinion IntoDecryption(KeyObject keyObject);
 
     IWrapper IntoUnwrapping(KeyObject keyObject);
 }
